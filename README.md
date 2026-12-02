@@ -34,7 +34,7 @@ CSV-файлы создаются с помощью файла `generate_data.py
 ### Шаг 1. Клонирование репозитория
 
 ```bash
-git clone <https://github.com/KekYshkin/network-traffic-analysis
+git clone https://github.com/KekYshkin/network-traffic-analysis
 cd network-traffic-analysis
 ```
 
