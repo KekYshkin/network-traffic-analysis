@@ -2,7 +2,7 @@
 Тема 4. Поле сетевого трафика: дивергенция и ротор.
 Генерация данных (один скрипт на команду) + проверка.
 
-Выход: traffic_field_noisy.csv (шум 5%), traffic_field_true.csv (истинное поле).
+Выход: data_team_4_noisy.csv (шум 5%), data_team_4_true.csv (истинное поле).
 Проверка: div F = 2, rot F = 2 (численные разности по внутренней области).
 """
 import numpy as np
@@ -27,10 +27,10 @@ Fy_noisy = Fy_true + rng.normal(0, 0.05 * amp_y, X.shape)
 # --- 4. Сохранение ---
 pd.DataFrame({"x": X.ravel(), "y": Y.ravel(),
               "F_x": Fx_noisy.ravel(), "F_y": Fy_noisy.ravel()}
-             ).to_csv("traffic_field_noisy.csv", index=False)
+             ).to_csv("data_team_4_noisy.csv", index=False)
 pd.DataFrame({"x": X.ravel(), "y": Y.ravel(),
               "F_x": Fx_true.ravel(), "F_y": Fy_true.ravel()}
-             ).to_csv("traffic_field_true.csv", index=False)
+             ).to_csv("data_team_4_true.csv", index=False)
 
 # --- 5. Проверка: div F = 2, rot F = 2 ---
 def div_rot(Fx, Fy, xs, ys):

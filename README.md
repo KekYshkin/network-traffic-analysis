@@ -19,8 +19,8 @@ network-traffic-divergence-curl/
 │
 ├── project_team_4.ipynb       # Основной Jupyter Notebook
 │
-├── traffic_field_true.csv    # Синтетические данные без шума
-├── traffic_field_noisy.csv   # Синтетические данные с шумом 5%
+├── data_team_4_true.csv      # Синтетические данные без шума
+├── data_team_4_noisy.csv     # Синтетические данные с шумом 5%
 ├── generate_data.py          # Скрипт генерации данных
 │
 ├── README.md                 # Описание проекта
