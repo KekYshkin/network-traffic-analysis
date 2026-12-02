@@ -15,7 +15,7 @@
 ## Структура проекта
 
 ```text
-network-traffic-divergence-curl/
+network-traffic-analysis/
 │
 ├── project_team_4.ipynb       # Основной Jupyter Notebook
 │
